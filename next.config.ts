@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  serverExternalPackages: [
+    "pdf-parse",
+    "pdf2md",
+    "mammoth",
+    "xlsx",
+  ],
 };
 
 export default nextConfig;
